@@ -13,7 +13,7 @@ Built with a strict focus on **data privacy and security**, this project elimina
 ## Key Features & Architecture
 
 * **Absolute Privacy (Air-gapped ready):** All processing—including text extraction, embedding generation, and LLM inference—happens entirely on the local machine.
-* ⚡ **Optimized Resource Management:** Implements the *Singleton* design pattern to cache the LLM and Embedding models in memory, drastically reducing latency across multiple queries.
+* Optimized Resource Management:** Implements the *Singleton* design pattern to cache the LLM and Embedding models in memory, drastically reducing latency across multiple queries.
 * **Incremental Indexing:** Avoids expensive full re-indexing. If the vector database already exists, new documents are appended incrementally (configurable).
 * **Local Vector Persistence:** Efficient on-disk storage using `ChromaDB`.
 * **Safe Memory Handling:** Uploaded files are temporarily staged on disk to utilize robust PDF parsers (`PyMuPDF`) and are safely wiped immediately after text extraction.
