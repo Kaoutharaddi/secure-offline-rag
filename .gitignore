@@ -1,0 +1,55 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Bases de datos locales y temporales
+bd_local/
+temp_docs/
+
+#BLOQUEO DE DOCUMENTOS SENSIBLES
+*.pdf
+*.txt
+*.docx
+docs/
+
+# Archivos propios de macOS
+.DS_Store
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Paquetes y artefactos de distribución
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+# Archivos de base de datos y almacenamiento local
+*.sqlite3
+*.db
+
+# Variables de entorno y secretos
+.env
+.env.*
+secrets.json
+credentials.json
+credentials.yml
+*.pem
+*.key
+
+# IDE / editores
+.vscode/
+.idea/
+
+# Cachés y otros
+.pytest_cache/
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
